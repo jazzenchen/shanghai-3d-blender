@@ -1,0 +1,11 @@
+# Restored local scenes containing third-party satellite imagery (do not commit)
+*_restored.blend
+*.blend1
+*.blend2
+
+# Render outputs & caches
+outputs/
+renders/
+__pycache__/
+*.pyc
+.DS_Store
